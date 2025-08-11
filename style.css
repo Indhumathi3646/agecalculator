@@ -1,0 +1,67 @@
+
+    body {
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(135deg, #fce4ec, #e0f7fa);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Arial, sans-serif;
+    }
+
+    fieldset {
+        text-align: center;
+        background: linear-gradient(135deg, #ffc0cb, #e6e6fa);
+        border: none;
+        border-radius: 15px;
+        padding: 30px 40px;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+        color: #666;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    fieldset:hover {
+        transform: scale(1.03);
+        box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+    }
+
+    input {
+        border: none;
+        border-radius: 20px;
+        width: 200px;
+        height: 30px;
+        background: linear-gradient(135deg, #90ee90, #ffffe0);
+        margin: 10px 0;
+        padding: 5px 10px;
+        font-size: 16px;
+        transition: transform 0.3s ease, background 0.5s ease;
+    }
+
+    input:hover {
+        transform: scale(1.05);
+        background: linear-gradient(135deg, #a8e6cf, #dcedc1);
+    }
+
+    input:focus {
+        outline: none;
+        box-shadow: 0 0 5px #66bb6a;
+    }
+
+    button {
+        padding: 10px 20px;
+        border-radius: 10px;
+        border: none;
+        background: linear-gradient(135deg, #add8e6, #ffb6c1);
+        font-size: 16px;
+        cursor: pointer;
+        margin-top: 15px;
+        transition: transform 0.3s ease, background 0.5s ease;
+    }
+
+    button:hover {
+        transform: scale(1.08) rotate(-1deg);
+        background: linear-gradient(135deg, #87cefa, #ff69b4);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    }
+
